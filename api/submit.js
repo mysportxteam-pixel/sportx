@@ -14,7 +14,7 @@ export default async function handler(req, res) {
   };
 
   const response = await fetch(
-    process.env.SUPABASE_URL + "/rest/v1/matches",
+    process.env.SUPABASE_URL + "/rest/v1/matches?select=*",
     {
       method: "POST",
       headers: {
